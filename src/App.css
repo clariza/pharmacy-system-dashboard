@@ -1,0 +1,83 @@
+@import "antd/dist/reset.css";
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-layout {
+  display: flex;
+  flex: 1;
+  margin-top: 46px; /* Altura del header */
+}
+
+.content-area {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  overflow: auto;
+  padding: 15px 20px;
+  background-color: #fff;
+}
+
+/* Mantener estilos existentes pero eliminar position:absolute */
+.page-header-container {
+  margin: 10px 0px;
+  border: 1px solid #e8e8e8;
+  border-radius: 7px;
+}
+
+.icon-shortcut-page-header {
+  margin-right: 3px;
+  padding: 4px;
+  border: solid;
+  border-width: 1px;
+  border-radius: 18px;
+}
+
+.ant-layout-sider-children .ant-menu > :first-child{
+  margin-top: 0px;
+}
+
+.shorcuts-header {
+  float: left;
+  margin-top: 8px;
+}
+
+.shorcuts-header button {
+  margin-right: 10px;
+}
+
+.new-sale-menu-item {
+  color: rgb(2, 214, 143) !important;
+}
+
+.new-order-menu-item {
+  color: rgb(242, 155, 21) !important;
+}
+
+.new-buy-menu-item {
+  color: rgb(66, 165, 245) !important;
+}
+
+/* Eliminar estos estilos problemáticos:
+.main-container-app {
+  background-color: #fff;
+  position: absolute;
+  top: 45px;
+  left: 0px;
+  right: 0px;
+  bottom: 41px;
+}
+
+.main-container-app-content {
+  padding-top: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+*/

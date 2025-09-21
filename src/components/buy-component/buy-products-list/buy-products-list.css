@@ -1,0 +1,14 @@
+.buy-product-list-table {
+  /* min-height: 545px; */
+  /* border-left: solid 2px #E8E8E8; */
+  height: 100%;
+  background-color: #fff;
+}
+
+.buy-product-list-table thead {
+  background-color: #E8E8E8;
+}
+
+.buy-product-list-table .ant-table-small {
+  border: 0px;
+}

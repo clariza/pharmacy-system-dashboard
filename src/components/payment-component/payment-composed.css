@@ -1,0 +1,17 @@
+.column-table-payments {
+  text-align: center;
+}
+
+.pay-search-field-client-form {
+  width: 230px !important;
+}
+
+.pay-search-field-client-form .ant-select-selection__placeholder {
+  margin-left: 32px !important;
+}
+
+.select-order-to-see-payment {
+  font-style: italic;
+  font-size: large;
+  font-weight: bold;
+}

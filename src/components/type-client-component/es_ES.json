@@ -1,0 +1,14 @@
+{
+  "CLIENT_TYPE": {
+    "TITLE": "Tipo de Clientes",  
+    "ID": "Id",
+    "NAME": "Nombre",
+    "DISCOUNT": "Descuento",
+    "DESCRIPTION": "Descripción",
+    "OPERATION": "Operación",
+    "FORM": {
+      "SAVE":"Guardar",
+      "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+    }
+  }
+}

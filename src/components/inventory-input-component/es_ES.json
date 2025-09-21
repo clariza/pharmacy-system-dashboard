@@ -1,0 +1,43 @@
+{
+  "FORM": {
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_FIELD": "Campo requerido"
+  },
+  "INVENTORY_INPUT" : {
+    "NEW_INPUT": "Nueva entrada",
+    "CREATE_WAREHOUSE_BRANCH": "Crear Sucursal / Almacen",
+    "INPUT_LIST": "Listado de Entradas",
+    "INPUT_QUERY": "Consultas Entradas",
+    "SAVE_INVENTORY_INPUT": "Guardar",
+    "REQUIRED_WAREHOUSE": "Seleccione <Sucursal / Almacen>"
+  },
+  "INVENTORY_TOOLBAR": {
+    "ADD_ITEM": "Agregar Item",
+    "CREATE_WAREHOUSE": "Nuevo Almacen",
+    "WAREHOUSE_BRANCH": "Sucursal / Almacen"
+  },
+  "PRODUCT": {
+    "TITLE": "Producto",
+    "CODE": "Código Barras",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "ACTIVE": "Principio Actívo",
+    "STATUS": "Estado",
+    "DESCRIPTION": "Descripción",
+    "PRICE_BUY": "P/Compra",
+    "PRICE_SALE": "P/Venta",
+    "ELABORATION": "F/Elaboración",
+    "EXPIRATION": "F/Expiración",
+    "MEASURE": "Medida",
+    "MARK": "Marca",
+    "PACKING": "Empaque",
+    "WAREHOUSE": "Almacen",
+    "BRANCH": "Sucursal",
+    "PROVIDER": "Proveedor",
+    "QUANTITY": "Cantidad",
+    "TOTAL": "Total",
+    "REMOVE": "Quitar",
+    "DETAIL": "Detalles",
+    "SEE_DETAIL": "Ver Detalles"
+  }
+}

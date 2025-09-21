@@ -1,0 +1,15 @@
+.complete-tab-container {
+  background-color: #fff;
+}
+
+.buy-complete-list {
+  background-color: #fff;
+}
+
+.buy-complete-list .ant-list-header{
+  background-color: #E8E8E8;
+}
+
+.buy-complete-list .ant-list-header span {
+  font-size: larger;
+}

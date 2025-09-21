@@ -1,0 +1,41 @@
+.chart-container {
+  height: 270px;
+  background-color: #fff;
+  border: 1px solid #73A1FF;
+  border-radius: 5px;
+  margin-bottom: 20px; /* Espaciado adicional */
+}
+
+.chart-container-small {
+  height: 250px;
+  padding-top: 5px;
+  background-color: #fff;
+  border: 1px solid #73A1FF;
+  border-radius: 5px;
+  margin-bottom: 20px; /* Espaciado adicional */
+}
+
+.dashboard-title-charts {
+  color: #1890FF;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: 'cairo';
+}
+
+.dashboard-layout-row {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.dashboard-container {
+  padding-right: 20px;
+  border-radius: 7px;
+  padding-bottom: 20px; /* Espaciado inferior */
+}
+
+.dashboard-period-label {
+  font-weight: 500;
+  font-size: 18px;
+  margin-right: 10px;
+  color: #1890FF;
+}

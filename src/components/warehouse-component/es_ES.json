@@ -1,0 +1,15 @@
+{
+  "WAREHOUSE": {
+    "TITLE": "Almacenes",  
+    "ID": "Id",
+    "NAME": "Nombre",
+    "ADDRESS": "Dirección",
+    "PHONE": "Teléfono",
+    "DESCRIPTION": "Descripción",
+    "OPERATION": "Operación",
+    "FORM": {
+      "SAVE":"Guardar",
+      "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+    }
+  }
+}

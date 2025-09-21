@@ -1,0 +1,31 @@
+.button-group-actions {
+  min-width: 70px;
+}
+
+.button-group-actions button {
+  margin-right: 2px;
+}
+
+.column-r-table {
+  text-align: center !important;
+}
+
+.ant-table-thead .column-r-table {
+  background-color: #e6f7ff;
+  color: #1E3952;
+  font-size: 15px;
+}
+
+.nested .ant-table-thead .column-r-table {
+  background-color: #00C0EF;
+  color: #FFF;
+  font-size: 15px;
+}
+
+.r-table .ant-table-body {
+  margin: 0px !important;
+}
+
+.r-table th.ant-table-selection-column {
+  background-color: #e6f7ff;
+}

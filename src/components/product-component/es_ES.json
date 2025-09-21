@@ -1,0 +1,16 @@
+{
+  "PRODUCT": {
+    "TITLE": "Items",  
+    "ID": "Id",
+    "NAME": "Nombre",
+    "ACTIVE": "Activo",
+    "BARCODE": "Código de barra",
+    "MARK": "Línea",
+    "DESCRIPTION": "Descripción",
+    "OPERATION": "Operación",
+    "FORM": {
+      "SAVE":"Guardar",
+      "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+    }
+  }
+}

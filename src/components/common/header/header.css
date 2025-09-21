@@ -1,0 +1,31 @@
+.app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 46px;
+  z-index: 1000;
+}
+.logo {
+  width: 209px;
+  height: 31px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 8px 20px 0px 12px;
+  float: left;
+  color: azure;
+  text-align: center;
+  line-height: 30px;
+  border-radius: 5px;
+}
+
+.logo .title {
+  font-size: 12pt;
+  margin-right: 5px;
+  margin-left: 5px;
+  font-weight: 200;
+}
+
+.logo .subtitle {
+  font-size: 12pt;
+  color: rgba(0, 255, 255, 0.45);
+}

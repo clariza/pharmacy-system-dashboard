@@ -1,0 +1,12 @@
+.detail-form {
+  background-color: #fff;
+}
+
+.detail-form input {
+  margin-bottom: 5px;
+}
+
+.detail-form .payment-type {
+  width: 100%;
+  margin-bottom: 5px;
+}

@@ -1,0 +1,31 @@
+.detail-form {
+  background-color: #fff;
+}
+
+.detail-form input {
+  margin-bottom: 5px;
+}
+
+.detail-form .payment-type {
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+.detail-buy-discount-field {
+  width: 100% !important;
+}
+
+.label-fields-detail-form {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: medium;
+  font-weight: bold;
+}
+
+.radio-field-detail-form {
+  font-size: medium;
+}
+
+.search-field {
+  width: 100%;
+}

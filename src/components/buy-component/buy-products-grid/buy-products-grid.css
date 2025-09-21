@@ -1,0 +1,7 @@
+.buy-products-table {
+  background-color: #fff;
+}
+
+.buy-products-table .ant-table-placeholder {
+  border-bottom: 0px !important;
+}

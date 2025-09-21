@@ -1,0 +1,9 @@
+{
+  "BUY_TOOLBAR": {
+    "TITLE": "Toolbar compras",
+    "ADD_ITEM": "Agregar Item",
+    "ITEMS": "Items",
+    "CREATE_ITEM": "Crear Item",
+    "EDIT_ITEM": "Editar Item"
+  }
+}

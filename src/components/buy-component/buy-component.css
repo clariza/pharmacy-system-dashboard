@@ -1,0 +1,40 @@
+.header-search {
+  background: #E8E8E8 !important;
+  border-radius: 7px 7px 2px 2px;
+}
+
+.container-buy {
+  margin: 10px;
+  height: 85%;
+}
+
+.container-buy-tabs {
+  height: 100%;
+  border-left: 1px solid #d9d9d9;
+  padding-left: 20px;
+}
+
+.container-buy-tabs .ant-tabs-content {
+  padding-left: 15px;
+}
+
+.confirm-buy-container {
+  margin-right: 20px;
+}
+
+.navigation-tabs-buttons {
+  margin-top: 20px;
+}
+
+.navigation-tabs-buttons button {
+  width: 150px;
+  margin-right: 10px;
+}
+
+.buy-toolbar-price-products {
+  width: 180px;
+}
+
+.select-field-detail-form {
+  width: 100%;
+}

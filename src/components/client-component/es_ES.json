@@ -1,0 +1,16 @@
+{
+  "CLIENT": {
+    "ID":"Id",
+    "TITLE": "Clientes",
+    "TYPE": "Tipo",
+    "NAME": "Nombre Apellido",
+    "DOCUMENT": "Documento",
+    "ADDRESS": "Dirección",
+    "PHONE": "Teléfono",
+    "EMAIL": "Email",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_TYPE": "Por favor ingrese el tipo de cliente.",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese el nombre del cliente.",
+    "OPERATION": "Operación"
+  }
+}

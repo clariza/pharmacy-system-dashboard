@@ -1,0 +1,703 @@
+{
+  "TABLE": {
+    "BUTTONS": {
+      "ADD": "Agregar",
+      "NEW": "Nuevo",
+      "EDIT": "Editar",
+      "DELETE": "Eliminar",
+      "EXPORT": "Exportar",
+      "SETTINGS": "Mostrar Columnas Tabla",
+      "SEARCH": "Buscar",
+      "RESET": "Limpiar",
+      "REMOVE": "Quitar"
+    },
+    "SPINNER": "Cargando...",
+    "OPERATION": "Operación",
+    "MODAL": {
+      "DELETE_CONFIRMATION_TITLE": "Esta seguro de eliminar",
+      "DELETE_CONFIRMATION_CONTENT": "El item seleccionado sera eliminado permanente de sus registros",
+      "DELETE_CONFIRMATION_YES": "Si",
+      "DELETE_CONFIRMATION_NO": "No"
+    },
+    "INPUTS": {
+      "SEARCH": "Texto a Buscar..."
+    },
+    "SELECT_FILTER_COLUMN": "Seleccione columnas a mostrar"
+  },
+  "FORM": {
+    "SAVE":"Guardar",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+  },
+  "HEADER": {
+    "BUTTONS": {
+      "SETTINGS": "Configuración",
+      "PERMISSION": "Permisos",
+      "PROFILE": "Perfil",
+      "EXIT": "Salir"
+    },
+    "CLEAR_NOTIFICATIONS": "Limpiar Notificaciones",
+    "LOGOUT_CONFIRMATION": {
+      "TITLE": "Esta seguro que desea salir?",
+      "CONTENT": "Si usted confirma esto, la sesión sera cerrada.",
+      "OK": "Si",
+      "CANCEL": "No"
+    }
+  },
+  "CLIENT_SEARCH_PANEL": {
+    "TITLE": "Cliente",
+    "CODE": "Código",
+    "NAME": "Nombre o Razón Social",
+    "PHONE": "Teléfono",
+    "ADDRESS": "Dirección",
+    "DOCUMENT": "NIT o CI",
+    "EMAIL": "Email",
+    "SAVE": "Guardar Cliente",
+    "LOCATION": "Ubicación GPS",
+    "LOCATION_GPS_MODAL": {
+      "TITLE": "Seleccione la ubicación del cliente",
+      "MAP_SEARCH_PLACES": "Buscar Lugares"
+    }
+  },
+  "ORDER": {
+    "EDIT": "Editar",
+    "DELETE": "Eliminar",
+    "INVOICE": "Factura",
+    "PROPOSAL_TITLE": "Proformas",
+    "ORDER_TITLE": "Ventas",
+    "COMPLEMENTARY_INFO": "Información complementaria",
+    "MARBLING": {
+      "TITLE": "Marmolera",
+      "ACCESSORY": {
+        "ENABLE": "Agregar Accesorios"
+      },
+      "TABLE": {
+        "SELECT_UNIT": "Seleccione Unidad",
+        "SELECT_MATERIAL": "Seleccione Material",
+        "SELECT_COLOR": "Seleccione Color",
+        "COLUMNS": {
+          "AMOUNT": "Cantidad",
+          "UNIT": "Unidad",
+          "MATERIAL": "Material",
+          "COLOR": "Color",
+          "UNIT_PRICE": "Precio Unitario",
+          "ACCESSORY": "Accesorio",
+          "DESCRIPTION": "Descripción",
+          "TOTAL": "Importe"
+        },
+        "ROWS": {
+          "ZOCALO": "Zocalo",
+          "RANDA": "Randa",
+          "VISTO": "Visto"
+        }
+      }
+    },
+    "FOUNDRY": {
+      "ITEMS": {
+        "MATERIAL": "Material",
+        "SIZE": "Tamaño",
+        "LETTER": "Letras",
+        "LETTER_TYPE": "Tipo letras",
+        "TYPE": "Tipo",
+        "MODEL": "Modelo",
+        "DOOR_TYPE": "Puerta",
+        "MARBLE": "Mármol",
+        "GRANITE": "Granito",
+        "CHAPEL": "Capilla",
+        "PORTRAIT": "Portafoto",
+        "BACKGROUND": "Fondo",
+        "IMAGE": "Imágen",
+        "VASE": "Florero",
+        "VASE_TYPE": "Tipo florero",
+        "DECEASED_NAME": "Nombre del difunto",
+        "INITIALS": "Sigla lápida",
+        "EPITAPH": "Epitáfio",
+        "EPITAPH_TYPE": "Tipo epitáfio",
+        "BOOK": "Librito",
+        "SELECT_EPITAPH": "Seleccione un epitáfio",
+        "DECEASED_DATE": "Fecha de fallecimiento",
+        "RELEASE_DATE": "Fecha de entrega",
+        "OBSERVATIONS": "Nota",
+        "NORMAL": "Normal",
+        "GLASS": "Vidrio",
+        "METAL": "Metal",
+        "REFERENCIAL_PRICE": "Precio referencial"
+      }
+    },
+    "STANDARD": {
+      "TITLE": "Estándar",
+      "TABLE": {
+        "SELECT_PRODUCT": "Seleccione Producto",
+        "SELECT_UNIT": "Seleccione Unidad",
+        "AMOUNT": "Cantidad",
+        "UNIT": "Unidad",
+        "PRODUCT": "Producto",
+        "DETAIL": "Detalle",
+        "UNIT_PRICE":"Precio Unitario",
+        "TOTAL": "Subtotal",
+        "ADD": "Agregar item",
+        "REMOVE": "Quitar item"
+      }
+    },
+    "BUTTONS": {
+      "MARBLING": "Marmolera",
+      "FOUNDRY": "Fundición",
+      "OTHERS": "Otros",
+      "SERVICES": "Servicios",
+      "OPEN": "Abrir",
+      "SAVE": "Guardar",
+      "NEW": "Nuevo",
+      "DELETE": "Eliminar",
+      "ADD_SECTION": "Agregar",
+      "PRINT": "Imprimir",
+      "ADD_CLIENT": "Agregar Cliente",
+      "CONFIGURATION": "Configuración",
+      "DO_PAYMENT": "Pagar"
+    },
+    "EXTRA_DESCRIPTION": "Descripción Adicional",
+    "ORDER_EMPTY_MESSAGE": "Venta Vacía",
+    "PROPOSAL_EMPTY_MESSAGE": "Proforma Vacía",
+    "SEARCH": {
+      "SELECT_WORKS": "Seleccione Trabajo a Realizar",
+      "AVAILABLE_WORKS": "Agregar Trabajos"
+    },
+    "MODAL": {
+      "TITLE": "Editar Nombre",
+      "FIELD_NAME": "Nombre",
+      "TITLE_PAY_ORDER": "Pagos Pedido",
+      "TITLE_TREE_PROPOSAL": "Configuración Items",
+      "SECTION_TREE_PROPOSAL_NAME": "Nombre Sección",
+      "BUTTONS": {
+        "ADD": "Agregar Sección",
+        "REMOVE": "Quitar",
+        "EDIT": "Editar Sección",
+        "UP": "Subir",
+        "DOWN": "Bajar",
+        "SAVE": "Guardar",
+        "SAVE_NEW": "Agregar",
+        "SAVE_EDIT": "Modificar",
+        "CLOSE": "Cerrar",
+        "DELETE": {
+          "TITLE": "Esta seguro de eliminar este elemento?",
+          "YES": "Si",
+          "NO": "No"
+        }
+      }
+    },
+    "SECTION": {
+      "DEFAULT_NAME": "Sección 1",
+      "EDIT_TAB_NAME": "Editar nombre pestaña"
+    },
+    "LOCATION_GPS_MODAL": {
+      "TITLE": "Seleccione la ubicación del cliente",
+      "MAP_SEARCH_PLACES": "Buscar Lugares"
+    },
+    "CODE":"Código",
+    "CLIENT": "Cliente",
+    "BRANCH": "Sucursal",
+    "USER": "Usuario",
+    "DATE":"Fecha",
+    "STATUS": "Estado",
+    "INITIAL_PRICE":"Precio inicial",
+    "LAST_PRICE":"Precio final",
+    "DISCOUNT":"Descuento",
+    "TAGS":"Etiquetas",
+    "BILL": "Factura",
+    "RELEASE": "Entrega",
+    "PAYS": "Pagos",
+    "DEBT": "A cuenta",
+    "PREVIEW":"Vista prévia",
+    "DELIVERY": "Entregas",
+    "WORKS": "Trabajos",
+    "ADDRESS":"Dirección",
+    "GPS_ADDRESS": "Ubicación GPS",
+    "NEW_TAG": "Nueva etiqueta",
+    "TOTAL_WORKS": "Precio Inicial",
+    "DISCOUNT_MONEY": "Descuento Bs.",
+    "DISCOUNT_PERCENTAGE": "Descuento %",
+    "TOTAL": "Precio final",
+    "TOTAL_DESCRIPTIONS": "Precio final sujeto a descuentos.",
+    "INVALID_CLIENT": "Cliente inválido, proceda a seleccionar un cliente válido.",
+    "INVALID_SECTIONS": "No fueron encontradas secciones válidas para proceder a la impresión de la proforma.",
+    "INVALID_DATA": "Es necesario llenar los campos en cada trabajo, proceda a completar la información necesaria."
+  },
+  "PROPOSAL": {
+    "TITLE": "Proformas",
+    "ID": "Id",
+    "TAGS": "Etiquetas",
+    "CODE": "Código",
+    "CLIENT": "Cliente",
+    "ADDRESS": "Dirección proforma",
+    "LOCATION": "Ubicación GPS",
+    "LOCATION_GPS_MODAL": {
+      "TITLE": "Seleccione la ubicación del cliente",
+      "MAP_SEARCH_PLACES": "Buscar Lugares"
+    },
+    "NEW_TAG": "Nueva etiqueta",
+    "COMPLEMENTARY_INFO": "Información complementaria",
+    "USER":"Usuario",
+    "INITIAL_PRICE": "Precio inicial",
+    "DISCOUNT": "Descuento",
+    "TOTAL": "Total",
+    "DATE": "Fecha",
+    "WORKS": "Trabajos",
+    "PREVIEW": "Vista prévia",
+    "EDIT": "Editar",
+    "COPY": "Duplicar",
+    "CONVERT": "Convertir a pedido",
+    "DELETE": "Eliminar"
+  },
+  "PROFILE": {
+    "TITLE": "Perfil",
+    "ERROR_MESSAGE": "Hay algunos problemas con tu operación.",
+    "GO_HOME": "Ir Inicio",
+    "BRANCH_NAME": "Empresa",
+    "FULLNAME": "Nombre",
+    "DOCUMENT": "NIT o CI",
+    "CODE": "Código",
+    "ADDRESS": "Dirección",
+    "PHONE": "Teléfono",
+    "EMAIL": "Email",
+    "SAVE": "Guardar",
+    "RESET": "Cambiar Contraseña",
+    "MODAL": {
+      "TITLE": "Cambiar contraseña",
+      "OLD_PASSWORD": "Ingrese su contraseña actual",
+      "NEW_PASSWORD": "Ingrese su nueva contraseña",
+      "RE_NEW_PASSWORD": "Re-ingrese su nueva contraseña",
+      "INCONSISTENT": "Las contraseñas ingresadas son inconsistentes!",
+      "UPDATE": "Cambiar"
+    }
+  },
+  "CLIENT": {
+    "ID":"Id",
+    "TITLE": "Clientes",
+    "CLIENT_TYPE": "Tipo",
+    "FIRSTNAME": "Nombres",
+    "LASTNAME": "Apellidos",
+    "DOCUMENTNUMBER": "Documento",
+    "ADDRESS": "Dirección",
+    "WORKPOSITION": "Cargo",
+    "PHONENUMBER": "Teléfono",
+    "EMAIL": "Email",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_CLIENTTYPE": "Por favor ingrese el tipo de cliente.",
+    "MESSAGE_EMPTY_FIRSTNAME": "Por favor ingrese el/los nombres del cliente.",
+    "MESSAGE_EMPTY_LASTNAME": "Por favor ingrese el/los apellidos del cliente."
+  },
+  "CLIENT_TYPE": {
+    "TITLE": "Tipo Clientes",
+    "TYPE": "Tipo de Cliente",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_TYPE": "Por favor ingrese el tipo de cliente."
+  },
+  "CHAPEL": {
+    "ID": "Id",
+    "TITLE": "Capillas",
+    "NAME": "Nombre",
+    "IMAGE": "Imágen",
+    "IMAGE_DESCRIPTION": "Haga click o arrastre una imágen a esta área",
+    "IMAGE_WARNING": "Soporte para un solo archivo.",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "EPITAPH": {
+    "ID": "Id",
+    "TO": "Dirigido A",
+    "TITLE": "Epitafios",
+    "CONTENT": "Contenido",
+    "OBSERVATIONS": "Observaciones",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_TO": "Por favor ingrese para quien es dirigido.",
+    "MESSAGE_EMPTY_CONTENT": "Por favor ingrese el contenido."
+  },
+  "VASE": {
+    "ID": "Id",
+    "TITLE": "Floreros",
+    "NAME":"Nombre",
+    "IMAGE": "Imágen",
+    "IMAGE_DESCRIPTION": "Haga click o arrastre una imágen a esta área",
+    "IMAGE_WARNING": "Soporte para un solo archivo.",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "BACKGROUND": {
+    "ID": "Id",
+    "TITLE": "Fondos",
+    "NAME":"Nombre",
+    "IMAGE": "Imágen",
+    "IMAGE_DESCRIPTION": "Haga click o arrastre una imágen a esta área",
+    "IMAGE_WARNING": "Soporte para un solo archivo.",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "IMAGE": {
+    "ID": "Id",
+    "TITLE": "Imágenes",
+    "NAME":"Nombre",
+    "IMAGE": "Imágen",
+    "IMAGE_DESCRIPTION": "Haga click o arrastre una imágen a esta área",
+    "IMAGE_WARNING": "Soporte para un solo archivo.",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "JAMB": {
+    "ID":"Id",
+    "TITLE": "Jambas",
+    "NAME":"Nombre",
+    "PRICE":"Precio",
+    "SIZE": "Tamaño",
+    "MODEL":"Modelo",
+    "IMAGE": "Imágen",
+    "IMAGE_DESCRIPTION": "Haga click o arrastre una imágen a esta área",
+    "IMAGE_WARNING": "Soporte para un solo archivo.",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "MESSAGE_EMPTY_PRICE": "Por favor ingrese el precio.",
+    "MESSAGE_EMPTY_SIZE": "Por favor ingrese el tamaño.",
+    "MESSAGE_EMPTY_MODEL": "Por favor ingrese el modelo."
+  },
+  "LETTER": {
+    "NAME":"Nombre",
+    "TITLE": "Letras",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "MODEL": {
+    "ID": "Id",
+    "TITLE": "Modelos",
+    "NAME":"Nombre",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "PORTRAIT": {
+    "ID":"Id",
+    "TITLE": "Portaretratos",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "MATERIAL": {
+    "TITLE": "Materiales",
+    "ID": "Id",
+    "UNIT":"Unidad",
+    "TYPE": "Tipo",
+    "NAME": "Nombre",
+    "PRICE": "Precio VIP",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_UNIT": "Por favor ingrese la unidad.",
+    "MESSAGE_EMPTY_TYPE": "Por favor ingrese el tipo.",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "MESSAGE_EMPTY_PRICE": "Por favor ingrese el precio VIP."
+  },
+  "SIZE": {
+    "TITLE": "Tamaños",
+    "ID": "Id",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_ID": "Por favor ingrese un ID."
+  },
+  "LETTER_TYPE": {
+    "TITLE": "Tipo de letra",
+    "ID": "Id",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_ID": "Por favor ingrese un ID."
+  },
+  "MATERIAL_TYPE": {
+    "TITLE": "Tipo Material",
+    "ID": "Id",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_ID": "Por favor ingrese un ID."
+  },
+  "VIEW": {
+    "TITLE": "Vistos",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "PRICE": "Precio",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "MESSAGE_EMPTY_PRICE": "Por favor ingrese el precio."
+  },
+  "UNIT": {
+    "TITLE": "Unidades",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre."
+  },
+  "REASON": {
+    "ID":"Id",
+    "TITLE": "Razones",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "SAVE": "Guardar"
+  },
+  "INCOME": {
+    "ID": "Id",
+    "TITLE": "Ingresos",
+    "USER_CODE": "Usuario",
+    "BRANCH": "Sucursal",
+    "REASON": "Razón",
+    "AMOUNT": "Monto",
+    "DATE": "Fecha",
+    "TIME": "Hora",
+    "DETAILS": "Detalle",
+    "PEOPLE_ASSIGNED": "Persona a cargo",
+    "TYPE": "Tipo",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_USER_CODE": "Por favor seleccione un código de usuario.",
+    "MESSAGE_EMPTY_BRANCH": "Por favor seleccione una sucursal.",
+    "MESSAGE_EMPTY_REASON": "Por favor seleccione una razón.",
+    "MESSAGE_EMPTY_AMOUNT": "Por favor ingrese un monto.",
+    "MESSAGE_EMPTY_DETAILS": "Por favor ingrese el detalle.",
+    "MESSAGE_EMPTY_PEOPLE_ASSIGNED": "Por favor ingrese la persona a cargo.",
+    "TABLE": {
+      "BUTTONS": {
+        "PRINT": "Imprimir",
+        "EDIT": "Editar",
+        "DELETE": "Eliminar"
+      }
+    }
+  },
+  "EXPENSES": {
+    "ID": "Id",
+    "TITLE": "Egresos",
+    "USER_CODE": "Usuario",
+    "BRANCH": "Sucursal",
+    "REASON": "Razón",
+    "AMOUNT": "Monto",
+    "DATE": "Fecha",
+    "TIME": "Hora",
+    "DETAILS": "Detalle",
+    "PEOPLE_ASSIGNED": "Persona a cargo",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_USER_CODE": "Por favor seleccione un código de usuario.",
+    "MESSAGE_EMPTY_BRANCH": "Por favor seleccione una sucursal.",
+    "MESSAGE_EMPTY_REASON": "Por favor seleccione una razón.",
+    "MESSAGE_EMPTY_AMOUNT": "Por favor ingrese un monto.",
+    "MESSAGE_EMPTY_DETAILS": "Por favor ingrese el detalle.",
+    "MESSAGE_EMPTY_PEOPLE_ASSIGNED": "Por favor ingrese la persona a cargo."
+  },
+  "ROLE": {
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "SAVE": "Guardar"
+  },
+  "RESOURCE": {
+    "NAME": "Nombre",
+    "TITLE": "Título",
+    "DESCRIPTION": "Descripción",
+    "MESSAGE_EMPTY_NAME": "Por favor ingrese un nombre.",
+    "SAVE": "Guardar"
+  },
+  "PERMISSION": {
+    "TITLE": "Permisos",
+    "SAVE": "Guardar",
+    "ROLES": "Roles",
+    "SELECT_ROL": "Seleccione un rol",
+    "STEP_ONE": "1. Seleccione rol a modificar.",
+    "STEP_TWO": "2. Seleccione los permisos para cada recurso del sistema."
+  },
+  "USER": {
+    "TITLE": "Usuarios",
+    "CODE": "Código",
+    "USER": "Usuario",
+    "PASSWORD": "Contraseña",
+    "ROLE": "Rol",
+    "BRANCH": "Sucursal",
+    "STATUS": "Estado",
+    "FIRSTNAME": "Nombres",
+    "LASTNAME": "Apellidos",
+    "DOCUMENT": "NIT o CI",
+    "ADDRESS": "Dirección",
+    "PHONE": "Teléfono",
+    "ACTION": "Operación",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "MESSAGE_MIN_LENGTH": "Ingrese al menos 5 caracteres.",
+    "ROLES": "Seleccione un rol",
+    "BRANCHS": "Seleccione una sucursal",
+    "SAVE": "Guardar"
+  },
+  "PAYMENT": {
+    "ID":"Id",
+    "USER": "Usuario",
+    "DATE": "Fecha",
+    "TIME": "Hora",
+    "BRANCH": "Sucursal",
+    "NEW_PAYMENT": "Nuevo pago",
+    "CREATE_NEW_PAYMENT": "Crear nuevo pago",
+    "DO_PAYMENT": "Realizar Pago",
+    "CLIENT_CODE": "Código cliente",
+    "CLIENT_NAME": "Nombre cliente",
+    "CLIENT_DOCUMENT": "NIT o CI",
+    "CLIENT_PHONE": "Teléfono",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "TITLE": "Pagos",
+    "CLIENT": "Cliente",
+    "ORDER": "Pedido",
+    "CLIENT_ORDERS": "Pedidos cliente",
+    "PAYMENTS_ORDER": "Pagos pedido",
+    "AMOUNT": "Monto",
+    "TYPE": "Tipo",
+    "OBSERVATION": "Observación",
+    "TOTAL_PAY": "Total pagos",
+    "TOTAL_DEBT": "Debe",
+    "TOTAL_PAY_DESCRIPTION": "Monto total registrado hasta la fecha",
+    "WORKS_ORDER": "Trabajos en pedido",
+    "PRINT": "Imprimir",
+    "PRINT_ALL": "Imprimir todo",
+    "NO_PRINT_DATA": "No existen pagos para imprimir.",
+    "SAVE": "Guardar",
+    "SHOULD_ORDER_SELECTED": "Seleccione un pedido para obtener sus pagos e imprimirlos."
+  },
+  "DELIVERY": {
+    "ID":"Id",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "TITLE": "Notas de entrega para",
+    "CLIENT": "Cliente",
+    "ORDER": "Pedido",
+    "QUANTITY": "Cantidad",
+    "UNIT": "Unidad",
+    "DETAIL": "Detalle",
+    "PRINT": "Imprimir",
+    "REMOVE": "Quitar",
+    "NO_PRINT_DATA": "No existen pagos para imprimir.",
+    "SAVE": "Guardar",
+    "ADD": "Agregar"
+  },
+  "WORK_STATE": {
+    "STATUS": "Estado",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "TITLE": "Estados trabajos",
+    "SAVE": "Guardar",
+    "DESCRIPTION": "Descripción"
+  }, 
+  "PROVIDER": {
+    "ID":"Id",
+    "TITLE": "Proveedores",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción"
+  }, 
+  "USER_STATE": {
+    "STATUS": "Estado",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "TITLE": "Estados usuarios",
+    "SAVE": "Guardar",
+    "DESCRIPTION": "Descripción"
+  },
+  "WORKS": {
+    "ID":"Id",
+    "TYPE":"Tipo",
+    "NAME":"Nombre",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+    "OBSERVATIONS": "Observaciones",
+    "DESCRIPTION": "Descripción",
+    "TITLE": "Trabajos",
+    "SAVE": "Guardar"
+  },
+  "WORK_TYPE": {
+    "TITLE": "Tipo trabajos",
+    "NAME": "Nombre",
+    "ID": "Id",
+    "DESCRIPTION": "Descripción",
+    "STATUS": "Estado",
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+  },
+  "CLIENT_ACCOUNT": {
+    "TITLE_RECEIVABLE": "Cuentas pendientes",
+    "TITLE_COLLECTED": "Cuentas canceladas",
+    "ORDER": "Pedido",
+    "CODE": "Código cuenta cliente",
+    "STATUS": "Estado",
+    "CLIENT": "Cliente",
+    "CLIENT_FIRSTNAME": "Nombres",
+    "CLIENT_LASTNAME": "Apellidos",
+    "AMOUNT": "Monto",
+    "DESCRIPTION": "Descripción"
+  },
+  "INVOICE": {
+    "TITLE": "Facturas impresas",
+    "ID":"Id",
+    "INVOICE_NUMBER": "Número",
+    "DATE": "Fecha",
+    "CLIENT_NAME": "Cliente",
+    "NIT_CI": "NIT o CI",
+    "INITIAL_PRICE": "Precio Inicial",
+    "LAST_PRICE": "Precio",
+    "DISCOUNT": "Descuento",
+    "STATUS": "Estado",
+    "WORK_TYPE": "Trabajo",
+    "ORDER_ID": "Pedido"
+  },
+  "INVOICE_CONFIG": {
+    "TITLE": "Talonarios",
+    "ID":"Id",
+    "BRANCH": "Sucursal",
+    "WORK_TYPE": "Tipo Trabajo",
+    "NIT": "NIT",
+    "DUE_DATE": "Fecha de Vencimiento",
+    "AUTHORIZATION_NUMBER": "Numero de Autorizacion",
+    "ID_BRANCH": "ID - Sucursal",
+    "BRANCH_NAME": "Nombre Sucursal"
+  },
+  "PRODUCT": {
+    "TITLE": "Productos",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "UNIT_PRICE":"Precio",
+    "UNIT": "Unidad",
+    "CATEGORY": "Categoria",
+    "DESCRIPTION": "Descripción"
+  },
+  "CATEGORY": {
+    "TITLE": "Categorias",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción"
+  },
+  "INVENTORY": {
+    "FROM": "Desde",
+    "TO": "Hasta",
+    "ID": "Id",
+    "DATE": "Fecha",
+    "DATE_CREATED": "Fecha Registro",
+    "EXPIRATION_DATE": "Expiración",
+    "TIME": "Hora",
+    "PRODUCT": "Producto",
+    "PRODUCT_PRICE": "Precio",
+    "AMOUNT": "Cantidad",
+    "USER": "Usuario",
+    "DESCRIPTION": "Descripción",
+    "STOCK": "Existencias Disponibles",
+    "BARCODE": "Código de barras",
+    "STOCK_MONEY": "Actual Contable",
+    "KARDEX": "Inventarios",
+    "PRINT": "Imprimir",
+    "INPUT": {
+      "TITLE": "Entradas",
+      "TITLE_MONEY": "Entradas Contables"
+    }, 
+    "OUTPUT": {
+      "TITLE": "Salidas",
+      "TITLE_MONEY": "Salidas Contables"
+    },
+    "WAREHOUSE": "Almacen"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "STATUS_USER": {
+    "TITLE": "Estados de Usuario",  
+    "ID": "Id",
+    "NAME": "Nombre",
+    "DESCRIPTION": "Descripción",
+    "OPERATION": "Operación",
+    "FORM": {
+      "SAVE":"Guardar",
+      "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+    }
+  }
+}

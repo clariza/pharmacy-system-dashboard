@@ -1,0 +1,67 @@
+{
+  "BUY": {
+    "TITLE": "Compras",
+    "PRODUCT": {
+      "TITLE": "Producto",
+      "CODE": "Código Barras",
+      "ID": "Id",
+      "NAME": "Nombre",
+      "ACTIVE": "Principio Actívo",
+      "STATUS": "Estado",
+      "DESCRIPTION": "Descripción",
+      "PRICE_BUY": "P/Compra",
+      "PRICE_SALE": "P/Venta",
+      "ELABORATION": "F/Elaboración",
+      "EXPIRATION": "F/Expiración",
+      "MEASURE": "Medida",
+      "MARK": "Marca",
+      "PACKING": "Empaque",
+      "WAREHOUSE": "Almacen",
+      "BRANCH": "Sucursal",
+      "PROVIDER": "Proveedor",
+      "QUANTITY": "Cantidad",
+      "TOTAL": "Total",
+      "REMOVE": "Quitar",
+      "DETAIL": "Detalles",
+      "SEE_DETAIL": "Ver Detalles"
+    },
+    "PROVIDER": {
+      "NIT": "NIT Empresa",
+      "NAME": "Nombre Empresa"
+    },
+    "TOTAL": "Total",
+    "DISCOUNT_PERCENTAGE": "Descuento %",
+    "DISCOUNT_MONEY": "Descuento Bs",
+    "MESSAGE_TOTAL": "Precio final sujeto a descuentos.",
+    "OBSERVATIONS": "Observaciones",
+    "ADD": "Agregar",
+    "ADD_TO_BUY": "Agregar a Compra",
+    "LOADING": "Cargando...",
+    "SEARCH": "Buscar",
+    "SEARCH_PRODUCT_BY": "Buscar Producto Por",
+    "OK": "Ok",
+    "MAKE_BUY": "Registrar Compra",
+    "DETAIL": {
+      "TITLE": "Detalle Compra",
+      "CANCEL": "Cancelar"
+    },
+    "SELECT_PROVIDER": "Selección Vendedor",
+    "SELECT_PRODUCTS": "Selección Productos",
+    "COMPLETE_BUY": "Finalizar Compra",
+    "NEXT": "Siguiente",
+    "BACK": "Atras",
+    "BILL_NUMBER": "Número de factura",
+    "TYPE_BUY": "Tipo de Compra",
+    "TYPES": {
+      "CREDIT": "Comprar a Crédito",
+      "EFFECTIVE": "Comprar al Contado",
+      "DEVOLUTION": "Comprar a Devolución"
+    },
+    "BRANCH": "Sucursal",
+    "WAREHOUSE": "Almacen",
+    "BRANCH_WAREHOUSE": "Sucursal / Almacen",
+    "REQUIRED_WAREHOUSE": "Sucursal / Almacen Requerido, Pestaña -> Selección Vendedor",
+    "CREATE_PRODUCT": "Crear Nuevo Item",
+    "EDIT_PRODUCT": "Editar Item"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "SALE": {
+    "PRODUCT": {
+      "TITLE": "PRODUCTO",
+      "CODE": "CODIGO BARRAS",
+      "ID": "ID",
+      "NAME": "NOMBRE",
+      "ACTIVE": "PRINCIPIO ACTIVO",
+      "STATUS": "ESTADO",
+      "DESCRIPTION": "DESCRIPCION",
+      "PRICE_BUY": "P/COMPRA",
+      "PRICE_SALE": "P/VENTA",
+      "ELABORATION": "F/ELABORACION",
+      "EXPIRATION": "F/EXPIRACION",
+      "AVAILABILITY": "DISPONIBLE",
+      "MEASURE": "MEDIDA",
+      "MARK": "MARCA",
+      "PACKING": "EMPAQUE",
+      "WAREHOUSE": "ALMACEN",
+      "BRANCH": "SUCURSAL",
+      "PROVIDER": "PROVEEDOR",
+      "QUANTITY": "CANTIDAD",
+      "TOTAL": "TOTAL",
+      "REMOVE": "QUITAR",
+      "DETAIL": "DETALLES",
+      "SEE_DETAIL": "VER DETALLES"
+    }
+  }
+}

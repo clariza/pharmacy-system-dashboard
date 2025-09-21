@@ -1,0 +1,33 @@
+.dashboard-card {
+  font-family: 'cairo';
+}
+
+.dashboard-card-container {
+  border: none !important;
+}
+
+.dashboard-card-big-content {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.dashboard-card-container-title {
+  display: flex;
+  justify-content: space-between;
+  line-height: 34px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #557BBA;
+}
+
+.dashboard-card-divider {
+  height: 1px;
+  background-color: #E8E8E8;
+  border: none;
+}
+
+.dashboard-card-footer {
+  font-style: italic;
+}

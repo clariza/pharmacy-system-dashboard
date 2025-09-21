@@ -1,0 +1,17 @@
+.buy-toolbar-container {
+  background-color: #e6f7ff;
+  border-radius: 5px;
+  padding: 16px 16px 16px;
+  border: 1px solid #91d5ff;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+}
+
+.buy-toolbar-container button {
+  margin-right: 10px;
+}
+
+.buy-toolbar-container span {
+  flex-grow: 1;
+}

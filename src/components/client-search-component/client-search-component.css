@@ -1,0 +1,11 @@
+.search-field-client-form {
+  width: 250px !important;
+}
+
+.optional-field-client-form {
+  width: 250px !important;
+}
+
+.search-field-client-form .ant-select-selection__placeholder {
+  margin-left: 32px !important;
+}

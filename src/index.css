@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Cairo !important;
+}
+
+.ant-layout-header ul {
+  border-radius: 0px, 0px, 18px, 18px;
+}
+
+.table-action-buttons button {
+  margin: 0px 5px;
+}
+
+/* Asegurar que el html y body ocupen toda la altura */
+html, body, #root {
+  height: 100%;
+}

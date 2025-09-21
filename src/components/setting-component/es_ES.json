@@ -1,0 +1,10 @@
+{
+  "SETTINGS": {
+    "ENTERPRISE": "Empresa",  
+    "NIT": "NIT o CI",
+    "TITLE": "Configuración",
+    "SUBTITLE": "Sistema",
+    "SAVE": "Guardar Cambios",
+    "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío."
+  }
+}

@@ -1,0 +1,12 @@
+.product-list-table {
+  background-color: #fff;
+  /* border-left: solid 2px #E8E8E8; */
+}
+
+.product-list-table thead {
+  background-color: #E8E8E8;
+}
+
+.product-list-table .ant-table-small {
+  border: 0px;
+}

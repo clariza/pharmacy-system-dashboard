@@ -1,0 +1,36 @@
+{
+  "FORM": {
+    "SAVE": "Guardar",
+    "MESSAGE_EMPTY_FIELD": "Campo requerido"
+  },
+  "INVENTORY_OUTPUT" : {
+    "NEW_OUTPUT": "Nueva salida",
+    "OUTPUT_LIST": "Listado de Salidas",
+    "OUTPUT_QUERY": "Consultas Salidas",
+    "SAVE_INVENTORY_OUTPUT": "Guardar"
+  },
+  "PRODUCT": {
+    "TITLE": "Producto",
+    "CODE": "Código Barras",
+    "ID": "Id",
+    "NAME": "Nombre",
+    "ACTIVE": "Principio Actívo",
+    "STATUS": "Estado",
+    "DESCRIPTION": "Descripción",
+    "PRICE_BUY": "P/Compra",
+    "PRICE_SALE": "P/Venta",
+    "ELABORATION": "F/Elaboración",
+    "EXPIRATION": "F/Expiración",
+    "MEASURE": "Medida",
+    "MARK": "Marca",
+    "PACKING": "Empaque",
+    "WAREHOUSE": "Almacen",
+    "BRANCH": "Sucursal",
+    "PROVIDER": "Proveedor",
+    "QUANTITY": "Cantidad",
+    "TOTAL": "Total",
+    "REMOVE": "Quitar",
+    "DETAIL": "Detalles",
+    "SEE_DETAIL": "Ver Detalles"
+  }
+}

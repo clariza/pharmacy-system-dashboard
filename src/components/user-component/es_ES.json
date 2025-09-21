@@ -1,0 +1,22 @@
+{
+  "USER": {
+    "TITLE": "Usuarios",  
+    "ID": "Id",
+    "NAME": "Nombre Apellido",
+    "USERNAME": "Nombre de usuario",
+    "PASSWORD": "Contraseña",
+    "ROLES": "Seleccione un rol",
+    "ROLE": "Rol",
+    "WAREHOUSE": "Almacen / Sucursal",
+    "STATUS": "Estado",
+    "DESCRIPTION": "Descripción",
+    "OPERATION": "Operación",
+    "ADDRESS": "Dirección",
+    "PHONE": "Teléfono",
+    "FORM": {
+      "SAVE":"Guardar",
+      "MESSAGE_EMPTY_FIELD": "El campo no puede ser vacío.",
+      "MESSAGE_MIN_LENGTH": ""
+    }
+  }
+}

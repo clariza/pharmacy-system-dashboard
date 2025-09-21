@@ -1,0 +1,8 @@
+{
+  "SALES": {
+    "SALES_PRODUCT": "VENTAS",
+    "TRANSFERS_PRODUCT": "TRANSFERENCIAS",
+    "DESCRIPTION_PRODUCT": "DESCRIPCION",
+    "LOADING": "Cargando..."
+  }
+}
